@@ -1,6 +1,3 @@
----
-title: Moje projekty!
----
 
 ## 1. Pierwszy projekt
 
