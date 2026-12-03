@@ -1,3 +1,7 @@
 ---
-title: Welcome to my blog!
+title: Moje projekty!
 ---
+
+## 1. Pierwszy projekt
+
+## 2. Drugi projekt 
