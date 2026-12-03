@@ -1,4 +1,6 @@
-
+---
+title: Lista projektów
+---
 
 
 ## 1. Pierwszy projekt
